@@ -1,4 +1,4 @@
-word = input("Enter a word:") or "python"
+word=input("Enter a word:" ) or "python"
 
 print("Word:",word)
 print("Length of the word:",len(word))
