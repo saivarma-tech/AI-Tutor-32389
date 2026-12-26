@@ -1,11 +1,10 @@
-# reading keys and values in the dictionary
-
-n=int(input("Enter number of entries:"))
-
-student={}
+n = int(input("Enter the number of entries (n): "))
+students = {}
 for i in range(n):
-    key=input("Enter key: ")
-    Value=input("Enter value: ")
-    student[key]=Value
-    
-print(student)
+    key = input("Enter key")
+    value = input("Enter value")
+    students[key] = value
+
+print("students data:")
+for key, value in students.items():
+    print(f"{key}: {value}")
