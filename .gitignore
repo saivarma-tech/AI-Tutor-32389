@@ -1,2 +1,20 @@
 project.txt
 .env
+
+# Python virtual environments
+backend/darkweb/
+backend/venv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
